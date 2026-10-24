@@ -22,7 +22,8 @@ public class TaskController {
     public ResponseEntity<TaskResponse> createTask(@RequestBody TaskRequest request) {
         // 1. Собираем объект задачи
         TaskResponse task = new TaskResponse(
-                UUID.randomUUID(),
+                //UUID.randomUUID(),
+                null,
                 "queued",
                 request.getUrls().size()
         );
